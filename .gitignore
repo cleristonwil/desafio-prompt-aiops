@@ -1,1 +1,4 @@
 run-question.sh
+.env
+.claude/
+.vscode/
