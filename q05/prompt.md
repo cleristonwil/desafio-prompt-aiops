@@ -63,4 +63,6 @@ Restrições:
 
 Formato, exatamente nesta ordem, sem introdução nem conclusão:
 
-1. Um único bloco de código `yaml` com os manifests (separados por `---`) e
+1. Um único bloco de código `yaml` com os manifests (separados por `---`) e comentários curtos nas decisões relevantes.
+2. Uma tabela "Antes | Depois | Por quê".
+3. Uma seção "Pontos de atenção" com no máximo 4 itens, com um único assunto cada. Um deles deve tratar das credenciais que estavam expostas no manifest original.
